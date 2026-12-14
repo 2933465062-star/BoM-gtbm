@@ -1,0 +1,10 @@
+{
+  "n_gen_each": 2560,
+  "gens_per_video": 10,
+  "tag": "gtbm_s2",
+  "fvd_base": 79.31044671119606,
+  "fvd_bm": 79.30421858152044,
+  "fvd_new": 78.51860371027183,
+  "delta_new_vs_base": 0.7918430009242314,
+  "delta_new_vs_bm": 0.7856148712486117
+}

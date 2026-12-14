@@ -1,0 +1,10 @@
+{
+  "n_gen_each": 2560,
+  "gens_per_video": 10,
+  "tag": "gtbmNF4",
+  "fvd_base": 79.31044671119606,
+  "fvd_bm": 79.30421858152044,
+  "fvd_new": 79.290874928455,
+  "delta_new_vs_base": 0.019571782741067523,
+  "delta_new_vs_bm": 0.013343653065447825
+}

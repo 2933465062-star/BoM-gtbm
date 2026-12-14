@@ -1,0 +1,23 @@
+{
+  "n_video": 224,
+  "gens_per_video": 10,
+  "metric": "FVD 10x, 14/16 chunks",
+  "n_gen_base": 2240,
+  "fvd_base": 88.033,
+  "n_gen_bm": 2240,
+  "fvd_bm": 86.972,
+  "n_gen_gtbm": 2240,
+  "fvd_gtbm": 85.668,
+  "n_gen_gtbm2k": 2240,
+  "fvd_gtbm2k": 85.16,
+  "n_gen_tf2k": 2240,
+  "fvd_tf2k": 93.998,
+  "real_maxdiff_base": 0.0,
+  "real_maxdiff_bm": 0.0,
+  "real_maxdiff_gtbm": 0.0,
+  "real_maxdiff_gtbm2k": 0.0,
+  "real_maxdiff_tf2k": 0.013931989669799805,
+  "delta_gtbm2k_vs_base": 2.873,
+  "delta_tf2k_vs_base": -5.965,
+  "delta_gtbm2k_vs_tf2k": 8.838
+}

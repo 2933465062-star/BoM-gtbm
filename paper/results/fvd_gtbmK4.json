@@ -1,0 +1,10 @@
+{
+  "n_gen_each": 2560,
+  "gens_per_video": 10,
+  "tag": "gtbmK4",
+  "fvd_base": 79.31044671119606,
+  "fvd_bm": 79.30421858152044,
+  "fvd_new": 78.29750424958517,
+  "delta_new_vs_base": 1.0129424616108906,
+  "delta_new_vs_bm": 1.006714331935271
+}
